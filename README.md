@@ -21,4 +21,18 @@ Writes one deterministic 1024x1024 PNG to `/output/entry.png`
 100% Python standard library (`math`, `struct`, `zlib`, `os`) — no Pillow,
 no network, no assets. The picture is drawn with a small supersampling
 rasterizer (scanline ellipses/polygons/rings, stamped capsules, bezier
-strokes) and encoded as PNG by hand.
+strokes) and encoded as PNG by hand. Render time is about 4 seconds.
+
+## The scene
+
+- One gag, readable in a second: the ramen escaped into a noodle spiral
+  orbit around the corgi's glass helmet — back arc behind the ears, front
+  arc under the chin, face and slurping mouth kept completely clear.
+- Zero-g consequences everywhere: glossy broth spheres, narutomaki discs,
+  a halved egg, green-onion rings, shrimp and loose noodle curls drifting.
+- The corgi is the hero: huge cheerful face, upright ears, white blaze,
+  rosy cheeks, tiny white-and-orange suit with chest panel, backpack,
+  red boots kicked out, one paw gripping the red RAMEN cup, the other
+  raising chopsticks with a dangling noodle bundle.
+- A huge riveted cabin window frames blue Earth with green continents and
+  cloud swirls below a starfield; caption: "NOODLES IN ORBIT. SLURP FIRST!"
